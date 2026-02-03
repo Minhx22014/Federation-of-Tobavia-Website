@@ -1,0 +1,32 @@
+p{
+    font-family: Tahoma;
+    
+}
+li{
+    font-family: Tahoma;
+}
+h1{
+    font-family: Tahoma;
+    text-align: center;
+}
+h2{
+    font-family: Tahoma;
+    text-align: center;
+}
+body{
+    background: linear-gradient(skyblue,lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+hr{
+    border: none;
+    height: 4px;
+    background-color: black;
+}
+#tin1{
+    width: 500px;
+    height: 300px;
+    border-style: solid;
+    background-color: white;
+    padding: 10px;
+}
